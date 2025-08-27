@@ -1,0 +1,121 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'inter';
+}
+
+body {
+    height: 100vh;
+    background-color: #121826;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    padding:50px;
+    background-color: #212936;
+    width:550px;
+    min-height:215px;
+    max-height: auto;
+    color: #E5E7EB;
+    border-radius: 10px;
+}
+.container>h1{
+    margin-bottom: 30px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+.container >p{
+    font-size: 0.875rem;
+}
+input::placeholder{
+    font-size: 1rem;
+    color:#E5E7EB;
+}
+input{
+    background-color: #212936;
+    border-radius: 10px;
+    height:50px;
+    width:100%;
+    padding:15px;
+    border:1.5px solid #4D5562;
+}
+
+button{
+    background-color: #845EEE;
+    border-radius: 20px;
+    width:30%;
+    padding:10px;
+    align-self: center;
+    color:#E5E7EB;
+    border: none;
+}
+
+.progress{
+    display: flex;
+    justify-content: center;
+    height:50px;
+    align-items: center;
+    color: #4D5562;
+    font-size: 0.75rem;
+}
+
+.step{
+    margin-right: 10px;
+}
+
+.pru{
+    background-color: #5425AF;
+    border-radius: 100%;
+    width:10px;
+    height: 10px;
+    align-self: center;
+    margin-right: 10px;
+}
+
+.hide{
+    display: none !important;
+}
+
+.checkbox-div {
+    padding: 15px;
+    background: #4D5562;
+    border: #4D5562 solid 1px;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+    margin-bottom: 8px;
+    color:#E5E7EB;
+}
+
+.checkbox-div.active {
+    background: #5425AF;
+    color: white;
+}
+
+.h{
+    background-color: #4D5562;
+    
+}
+@media (max-width:600px){
+    .container{
+        display: flex;
+        flex-direction: column;
+        gap:15px;
+        padding:20px;
+        background-color: #212936;
+        width:90vw;
+        min-height:205px;
+        max-height: auto;
+        color: #E5E7EB;
+
+    }
+}

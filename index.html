@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Multi-step Register Form | devChallenges.io</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <form action="">
+      
+
+      <div class="container" id="first">
+        <h1>Register</h1>
+        <p>Name</p>
+        <input type="text" id="name" name="name" minlength="8" placeholder="Enter your name"><br>
+        <p>Email</p>
+        <input type="email" id="email" name="email" placeholder="Example@gmail.com"> <br>
+        <button id="fbtn">Next</button>
+      </div>
+
+      <div class="container hide" id="second">
+        <h1>Which topics you are interested in?</h1>
+        <!-- Option 1 -->
+          <div class="checkbox-div" data-checkbox="option1">Software Development</div>
+          <input type="checkbox" name="topics" value='Software Development'hidden>
+
+          <!-- Option 2 -->
+          <div class="checkbox-div" data-checkbox="option2">User Experience</div>
+          <input type="checkbox" name="topics" value="User Experience"hidden>
+
+          <!-- Option 3 -->
+          <div class="checkbox-div" data-checkbox="option3">Graphic Design</div>
+          <input type="checkbox" name="topics" value="Graphic Design" hidden>
+        <button id="sbtn">Nextz</button>
+      </div>
+
+      <div class="container hide" id="third">
+        <h1>Summary</h1>
+        
+        <h2 id="names"></h2>
+        <h2 id="emails"></h2>
+        <p>topics</p>
+        <ul>
+
+        </ul>
+
+      </div>
+      
+    </form>
+    <div class="progress">
+        <p class="step">Step 1 of 3</p>
+
+        <p class="pru " id="ff"></p>
+        <p class="pru h" id="ss"></p>
+        <p class="pru h" id="tt"></p>
+      </div>
+    
+    <!-- 
+
+    Register
+
+    Name
+
+    Enter your name
+
+    Email
+
+    Example@gmail.com
+
+    Continue
+
+    Step 1 of 3
+
+    Which topics you are interested in?
+
+    Software Development
+
+    User Experience
+    
+    Graphic Design
+
+    Step 2 of 3
+
+    Summary
+
+    Name: Emily Johnson
+    Email: emily@emilyjohnsonstl.com
+
+    Topics:
+    User Experience
+    Graphic Design
+
+    Step 3 of 3
+     -->
+
+    <!-- <div class="author-info">
+      Coded by <a href="#">Your Name Here</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div> -->
+
+    <script src="index.js"></script>
+  </body>
+</html>
